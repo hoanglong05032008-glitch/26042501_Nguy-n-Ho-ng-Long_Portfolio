@@ -15,7 +15,7 @@ import type { AppendixModule, ProjectItem, ReflectionPillar } from '../types/por
   'bai-6': 'https://docs.google.com/document/d/1Fjlp_SNmtPkZcimmj6JKNTBLHbEKN1hm/edit?usp=sharing',
   appendix: 'https://docs.google.com/document/d/1oypraqXSkCzQNsqgD0FTCI7FJgzB9G8a/edit?usp=sharing',
 };
-};
+
 
 export const CAT_ASSETS = {
   realHero: realHeroImg,
