@@ -509,7 +509,8 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b4-fig3',
-        sourceFile: bai4_3',
+        sourceFile: sourceFile: bai4_3,
+```[cite: 10],
         figureLabel: 'Ảnh 3',
         title: 'Ảnh Google Docs',
         description: 'Màn hình cộng tác soạn thảo trực tuyến và ghi chú theo thời gian thực.',
