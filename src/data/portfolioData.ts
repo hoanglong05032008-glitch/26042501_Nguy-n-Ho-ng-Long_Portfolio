@@ -125,7 +125,7 @@ export const PROJECTS: ProjectItem[] = [
     imageSlots: [
       {
         id: 'b1-fig1',
-        sourceFile: 'tmpqcdxzp_nguyen-hoang-long.docx',
+        sourceFile: bai1_1,
         figureLabel: 'Ảnh 1',
         title: 'Tạo thư mục ổ D:',
         description: 'Khởi tạo thư mục ThucHanh_NguyenHoangLong trên ổ đĩa Local Disk (D:).',
@@ -133,7 +133,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b1-fig2',
-        sourceFile: 'tmpqcdxzp_nguyen-hoang-long.docx',
+        sourceFile: bai1_2,
         figureLabel: 'Ảnh 2',
         title: 'Đổi tên GhiChu.txt',
         description: 'Tạo tệp văn bản GhiChu.txt và đổi tên thành GhiChuQuanTrong.txt.',
@@ -141,7 +141,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b1-fig3',
-        sourceFile: 'tmpqcdxzp_nguyen-hoang-long.docx',
+        sourceFile: bai1_3,
         figureLabel: 'Ảnh 3',
         title: 'Copy sang thư mục TaiLieu',
         description: 'Tạo thư mục con TaiLieu và sao chép tệp GhiChuQuanTrong.txt vào bên trong.',
@@ -149,7 +149,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b1-fig4',
-        sourceFile: 'tmpqcdxzp_nguyen-hoang-long.docx',
+        sourceFile: bai1_4,
         figureLabel: 'Ảnh 4',
         title: 'Recycle Bin & Khôi phục',
         description: 'Thao tác Shift + Delete với DiChuyen.txt và khôi phục GhiChuQuanTrong.txt từ Recycle Bin.',
@@ -413,7 +413,7 @@ export const PROJECTS: ProjectItem[] = [
     imageSlots: [
       {
         id: 'b3-fig1',
-        sourceFile: 'tmpqcdxzp_nguyen-hoang-long.docx',
+        sourceFile: bai3_1,
         figureLabel: 'Ảnh 1',
         title: 'Prompt tác vụ Parental Burnout (PB)',
         description: 'Ảnh chụp đối chiếu 3 cấp độ prompt cho nghiên cứu của Phan Thị Lý & Lăng Huy.',
@@ -421,7 +421,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b3-fig2',
-        sourceFile: 'tmpqcdxzp_nguyen-hoang-long.docx',
+        sourceFile: bai3_2,
         figureLabel: 'Ảnh 2',
         title: 'Prompt Tính quyết định vs. Ý chí tự do',
         description: 'So sánh câu trả lời triết học hàn lâm và bản phân tích trực quan.',
@@ -429,7 +429,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b3-fig3',
-        sourceFile: 'tmpqcdxzp_nguyen-hoang-long.docx',
+        sourceFile: bai3_3,
         figureLabel: 'Ảnh 3',
         title: 'Bộ câu hỏi ôn tập Burnout học đường',
         description: 'Kết quả so sánh bản liệt kê dài và 3 câu hỏi cốt lõi dễ nhớ.',
@@ -493,7 +493,7 @@ export const PROJECTS: ProjectItem[] = [
     imageSlots: [
       {
         id: 'b4-fig1',
-        sourceFile: 'tmpepzdxq_26042501_nguyen-hoang-long_bai-3-cua-bai-4-tuan-6 (3).docx',
+        sourceFile: bai4_1,
         figureLabel: 'Ảnh 1',
         title: 'Ảnh Trello 4 bước',
         description: 'Luồng Btvn môn nmcns thứ 2 → Đang làm (thứ 3,4) → Chờ duyệt (thứ 5,6) → Đã xong (thứ 7).',
@@ -501,7 +501,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b4-fig2',
-        sourceFile: 'tmpepzdxq_26042501_nguyen-hoang-long_bai-3-cua-bai-4-tuan-6 (3).docx',
+        sourceFile: bai4_2,
         figureLabel: 'Ảnh 2',
         title: 'Ảnh Google Drive',
         description: 'Thư mục “Btvn môn cns” và tệp “Khái niệm của Bệnh stress”.',
@@ -509,7 +509,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b4-fig3',
-        sourceFile: 'tmpepzdxq_26042501_nguyen-hoang-long_bai-3-cua-bai-4-tuan-6 (3).docx',
+        sourceFile: bai4_3',
         figureLabel: 'Ảnh 3',
         title: 'Ảnh Google Docs',
         description: 'Màn hình cộng tác soạn thảo trực tuyến và ghi chú theo thời gian thực.',
@@ -593,7 +593,7 @@ export const PROJECTS: ProjectItem[] = [
     imageSlots: [
       {
         id: 'b5-fig1',
-        sourceFile: 'tmpf0n0i2_26042501_nguyen-hoang-long_-bai-2-cua-bai-5-tuan-78.docx',
+        sourceFile: bai5_1,
         figureLabel: 'Ảnh 1',
         title: 'Trang bìa slide Canva',
         description: 'Bố cục mở đầu bài thuyết trình thiên nhiên hoàn thiện trên Canva.',
@@ -601,7 +601,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b5-fig2',
-        sourceFile: 'tmpf0n0i2_26042501_nguyen-hoang-long_-bai-2-cua-bai-5-tuan-78.docx',
+        sourceFile: bai5_2,
         figureLabel: 'Ảnh 2',
         title: 'Slide nội dung & bảng màu',
         description: 'Minh họa phối màu #FFFFFF, #2E7D32, #E3F2FD, #FBC02D trong các slide.',
@@ -609,7 +609,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         id: 'b5-fig3',
-        sourceFile: 'tmpf0n0i2_26042501_nguyen-hoang-long_-bai-2-cua-bai-5-tuan-78.docx',
+        sourceFile: bai5_3,
         figureLabel: 'Ảnh 3',
         title: 'So sánh DALL-E & Stable Diffusion',
         description: 'Kết quả tạo ảnh thiên nhiên kèm câu thông điệp môi trường.',
@@ -706,7 +706,7 @@ export const PROJECTS: ProjectItem[] = [
     imageSlots: [
       {
         id: 'b6-fig1',
-        sourceFile: 'tmpxjosqg_26042501-nguyen-hoang-long--bai-4-cua-bai-6-tuan-910-2.docx',
+        sourceFile: bai6_1,
         figureLabel: 'Hình 1',
         title: 'Infographic AI có trách nhiệm',
         description: 'Sản phẩm trực quan tổng hợp chính sách và nguyên tắc sử dụng AI có trách nhiệm.',
