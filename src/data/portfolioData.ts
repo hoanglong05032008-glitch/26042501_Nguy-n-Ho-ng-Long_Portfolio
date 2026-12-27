@@ -6,14 +6,15 @@ import type { AppendixModule, ProjectItem, ReflectionPillar } from '../types/por
 
 // Cấu hình link minh chứng mặc định hiển thị cho mọi người xem công khai.
 // Người dùng vẫn có thể tự sửa/thêm tạm trên trình duyệt (lưu vào localStorage).
-export const DEFAULT_SUBMISSION_LINKS: Record<string, string> = {
-  'bai-1': '',
-  'bai-2': '',
-  'bai-3': '',
-  'bai-4': '',
+ export const DEFAULT_SUBMISSION_LINKS: Record<string, string> = {
+  'bai-1': 'https://docs.google.com/document/d/15aWB0qv6bbF8yttG-K3Guv2RsHa82aVg/edit?usp=sharing',
+  'bai-2': 'https://docs.google.com/document/d/1G55JhHFV7qPFmnrlBMX-c9vN21TC6v--/edit?usp=sharing',
+  'bai-3': 'https://docs.google.com/document/d/1GpRNPna_d5ClmlaqKzlSYzJCKHENfOho/edit?usp=sharing',
+  'bai-4': 'https://docs.google.com/document/d/1USv9rAU0sWwKIXRt49wlN8oo_m67P7Zt/edit?usp=sharing',
   'bai-5': 'https://canva.link/a8ld5f5cwwrl1w7',
-  'bai-6': '',
-  appendix: '',
+  'bai-6': 'https://docs.google.com/document/d/1Fjlp_SNmtPkZcimmj6JKNTBLHbEKN1hm/edit?usp=sharing',
+  appendix: 'https://docs.google.com/document/d/1oypraqXSkCzQNsqgD0FTCI7FJgzB9G8a/edit?usp=sharing',
+};
 };
 
 export const CAT_ASSETS = {
