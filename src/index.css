@@ -1,0 +1,615 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #F1F5F9;
+  --color-line: #E2E8F0;
+  --color-navy: #0F172A;
+  --color-navy-soft: #1E293B;
+  --color-slate-body: #334155;
+  --color-slate-muted: #64748B;
+  --color-sky: #0284C7;
+  --color-sky-hover: #0369A1;
+  --color-sky-soft: #E0F2FE;
+  --color-emerald: #059669;
+  --color-emerald-hover: #047857;
+  --color-emerald-soft: #D1FAE5;
+}
+
+:root {
+  --header-height: 70px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F2F6FB;
+    color: var(--color-navy);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #F2F6FB;
+    background-image:
+      radial-gradient(ellipse 75% 480px at 14% 0%, rgba(2, 132, 199, 0.11), transparent 68%),
+      radial-gradient(ellipse 65% 420px at 88% 8%, rgba(5, 150, 105, 0.09), transparent 66%),
+      radial-gradient(rgba(15, 23, 42, 0.065) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 24px 24px;
+    background-position: top left, top right, 0 0;
+  }
+
+  section,
+  article[id],
+  main [id] {
+    scroll-margin-top: calc(var(--header-height, 70px) + 20px);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button,
+  a,
+  input {
+    outline-color: var(--color-sky);
+  }
+}
+
+.header-offset-main {
+  padding-top: calc(var(--header-height, 70px) + 2rem);
+}
+
+@media (min-width: 768px) {
+  .header-offset-main {
+    padding-top: calc(var(--header-height, 70px) + 3rem);
+  }
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.table-scroll-smooth {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #CBD5E1 #F8FAFC;
+}
+
+.table-scroll-smooth::-webkit-scrollbar {
+  height: 7px;
+}
+
+.table-scroll-smooth::-webkit-scrollbar-track {
+  background: #F8FAFC;
+  border-radius: 999px;
+}
+
+.table-scroll-smooth::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+
+.table-scroll-smooth::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* =====================================================================
+   CREATIVE DESIGNER LAYER — Animations, Pseudo-elements & Visual Depth
+   (Pure presentation layer; zero impact on text, links, or data)
+   ===================================================================== */
+
+@keyframes creative-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes creative-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes creative-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes creative-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes creative-dot-ping {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(5, 150, 105, 0);
+  }
+}
+
+/* Subtle entrance reveal */
+.creative-reveal {
+  animation: creative-reveal-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.creative-reveal-delay-1 {
+  animation-delay: 80ms;
+}
+
+.creative-reveal-delay-2 {
+  animation-delay: 160ms;
+}
+
+.creative-reveal-delay-3 {
+  animation-delay: 240ms;
+}
+
+/* Animated sky-emerald gradient accent line */
+.creative-shimmer-line {
+  background: linear-gradient(90deg, #0284C7, #10B981, #38BDF8, #059669, #0284C7);
+  background-size: 240% 100%;
+  animation: creative-shimmer 7s ease-in-out infinite;
+}
+
+/* Subtle geometric pulse indicator dot (no text) */
+.creative-pulse-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: #059669;
+  animation: creative-dot-ping 2.6s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+/* Architectural ambient background orbs (screen only) */
+.creative-ambient-orb {
+  animation: creative-glow-pulse 9s ease-in-out infinite;
+}
+
+.creative-ambient-orb-alt {
+  animation: creative-glow-pulse 11s ease-in-out infinite reverse;
+}
+
+/* Button diagonal light sweep micro-interaction */
+.creative-btn-shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.creative-btn-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.24) 50%,
+    transparent 70%
+  );
+  transform: translateX(-130%) skewX(-18deg);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.creative-btn-shine:hover::after {
+  transform: translateX(130%) skewX(-18deg);
+}
+
+/* Luminous card rim + subtle hover elevation via pseudo-element */
+.creative-card-glow {
+  position: relative;
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease;
+}
+
+.creative-card-glow::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(2, 132, 199, 0.45),
+    rgba(16, 185, 129, 0.22) 45%,
+    rgba(2, 132, 199, 0) 75%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.32s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.creative-card-glow:hover::before {
+  opacity: 1;
+}
+
+.creative-card-glow:hover {
+  box-shadow:
+    0 14px 32px -12px rgba(15, 23, 42, 0.14),
+    0 0 0 1px rgba(2, 132, 199, 0.12),
+    0 8px 24px -14px rgba(5, 150, 105, 0.22);
+}
+
+/* Crisp viewfinder corner brackets (::before & ::after) */
+.creative-corner-frame {
+  position: relative;
+}
+
+.creative-corner-frame::before,
+.creative-corner-frame::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  z-index: 3;
+  transition: width 0.25s ease, height 0.25s ease, opacity 0.25s ease;
+}
+
+.creative-corner-frame::before {
+  top: 8px;
+  left: 8px;
+  border-top: 2px solid rgba(2, 132, 199, 0.72);
+  border-left: 2px solid rgba(2, 132, 199, 0.72);
+  border-top-left-radius: 4px;
+}
+
+.creative-corner-frame::after {
+  bottom: 8px;
+  right: 8px;
+  border-bottom: 2px solid rgba(5, 150, 105, 0.72);
+  border-right: 2px solid rgba(5, 150, 105, 0.72);
+  border-bottom-right-radius: 4px;
+}
+
+.creative-corner-frame:hover::before,
+.creative-corner-frame:hover::after {
+  width: 20px;
+  height: 20px;
+}
+
+/* Hero cat layered halo + offset geometric frame */
+.creative-hero-aura {
+  position: relative;
+}
+
+.creative-hero-aura::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border-radius: 22px;
+  background: radial-gradient(
+    ellipse at 30% 20%,
+    rgba(2, 132, 199, 0.24),
+    rgba(5, 150, 105, 0.16) 55%,
+    transparent 78%
+  );
+  filter: blur(18px);
+  z-index: 0;
+  pointer-events: none;
+  animation: creative-glow-pulse 7s ease-in-out infinite;
+}
+
+.creative-hero-aura::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: -10px;
+  bottom: -10px;
+  border-radius: 18px;
+  border: 1.5px dashed rgba(2, 132, 199, 0.28);
+  background: linear-gradient(135deg, rgba(2, 132, 199, 0.04), rgba(5, 150, 105, 0.05));
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Artistic section divider with glowing emerald-sky diamond node */
+.creative-divider {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(2, 132, 199, 0.35) 22%,
+    rgba(5, 150, 105, 0.45) 50%,
+    rgba(2, 132, 199, 0.35) 78%,
+    transparent
+  );
+}
+
+.creative-divider::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: #0F172A;
+  border: 2px solid #10B981;
+  box-shadow: 0 0 0 4px #F2F6FB, 0 0 12px rgba(16, 185, 129, 0.45);
+}
+
+/* Floating & interactive micro-motion for pixel cat charms */
+.creative-float {
+  animation: creative-float 4.2s ease-in-out infinite;
+}
+
+.creative-float-slow {
+  animation: creative-float 5.6s ease-in-out infinite;
+}
+
+.creative-pixel-charm {
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.28s ease;
+}
+
+.creative-pixel-charm:hover,
+.group:hover .creative-pixel-charm {
+  transform: translateY(-4px) scale(1.07) rotate(-3deg);
+}
+
+.creative-cat-photo-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.group:hover .creative-cat-photo-hover,
+.creative-cat-photo-hover:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 24px -10px rgba(5, 150, 105, 0.3);
+}
+
+/* Subtle glowing vertical line on navy quote card */
+.creative-navy-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 18px;
+  bottom: 18px;
+  width: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #38BDF8, #10B981, #38BDF8);
+  background-size: 100% 200%;
+  animation: creative-shimmer 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Heading underline accent flair */
+.creative-title-accent {
+  position: relative;
+  display: block;
+  width: fit-content;
+}
+
+.creative-title-accent::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 10px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #0284C7, #10B981);
+}
+
+/* Clean A4 PDF / Print output: hide UI chrome, inputs, buttons, and decorative animations */
+@media print {
+  @page {
+    size: A4;
+    margin: 13mm 13mm 15mm 13mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #0F172A !important;
+    font-size: 9.8pt;
+    line-height: 1.48;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print,
+  .export-hide,
+  input,
+  form {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-section {
+    display: block !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .print-break-before {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  header,
+  footer {
+    display: none !important;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .creative-reveal,
+  .creative-float,
+  .creative-float-slow,
+  .creative-shimmer-line,
+  .creative-pulse-dot,
+  .creative-ambient-orb,
+  .creative-ambient-orb-alt {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .creative-hero-aura::before,
+  .creative-hero-aura::after,
+  .creative-card-glow::before,
+  .creative-corner-frame::before,
+  .creative-corner-frame::after,
+  .creative-btn-shine::after {
+    display: none !important;
+  }
+
+  a[href^="http"]:not(.print-no-url-suffix)::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
+    color: #475569;
+    word-break: break-all;
+  }
+
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+    font-size: 8pt !important;
+  }
+
+  th,
+  td {
+    border: 1px solid #CBD5E1 !important;
+    padding: 4px 6px !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
+
+/* Active export preview mode toggled synchronously before PDF capture */
+html.is-exporting,
+html.is-exporting body {
+  background: #FFFFFF !important;
+  background-image: none !important;
+}
+
+html.is-exporting header,
+html.is-exporting footer,
+html.is-exporting main,
+html.is-exporting .no-print,
+html.is-exporting .export-hide,
+html.is-exporting input,
+html.is-exporting form {
+  display: none !important;
+}
+
+html.is-exporting .print-only {
+  display: block !important;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+  background: #FFFFFF;
+}
+
+html.is-exporting .creative-reveal,
+html.is-exporting .creative-float,
+html.is-exporting .creative-float-slow,
+html.is-exporting .creative-shimmer-line,
+html.is-exporting .creative-pulse-dot {
+  animation: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+html.is-exporting .creative-hero-aura::before,
+html.is-exporting .creative-hero-aura::after,
+html.is-exporting .creative-card-glow::before,
+html.is-exporting .creative-corner-frame::before,
+html.is-exporting .creative-corner-frame::after,
+html.is-exporting .creative-btn-shine::after {
+  display: none !important;
+}
+
+html.is-exporting .export-notice {
+  display: flex !important;
+}
+
+@media print {
+  .export-notice {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
