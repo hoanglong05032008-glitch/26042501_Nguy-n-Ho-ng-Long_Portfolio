@@ -4,29 +4,29 @@ import pixelCodingImg from '../assets/images/pixel_cat_coding_1798307793137.jpg'
 import pixelWaveImg from '../assets/images/pixel_cat_wave_1798307793183.jpg';
 import type { AppendixModule, ProjectItem, ReflectionPillar } from '../types/portfolio';
 // Bài 1
-import bai1_1 from '../assets/images/bai1-1-home.png';
-import bai1_2 from '../assets/images/bai1-2-new-menu.png';
-import bai1_3 from '../assets/images/bai1-3-folder-menu.png';
-import bai1_4 from '../assets/images/bai1-4-thuchanh-folder.png';
-import bai1_5 from '../assets/images/bai1-5-empty-folder.png';
+import bai1_1 from '../assets/images/bai1-1-home.png.png';
+import bai1_2 from '../assets/images/bai1-2-new-menu.png.png';
+import bai1_3 from '../assets/images/bai1-3-folder-menu.png.jpg';
+import bai1_4 from '../assets/images/bai1-4-thuchanh-folder.png.png';
+import bai1_5 from '../assets/images/bai1-5-empty-folder.png.png';
 
 // Bài 3
-import bai3_1 from '../assets/images/bai3-1-summary.png';
-import bai3_2 from '../assets/images/bai3-2-prompt-context.png';
-import bai3_3 from '../assets/images/bai3-3-prompt-steps.png';
+import bai3_1 from '../assets/images/bai3-1-summary.png.png';
+import bai3_2 from '../assets/images/bai3-2-prompt-context.png.png';
+import bai3_3 from '../assets/images/bai3-3-prompt-steps.png.png';
 
 // Bài 4
-import bai4_1 from '../assets/images/bai4-1-trello-card.png';
-import bai4_2 from '../assets/images/bai4-2-trello-board.png';
-import bai4_3 from '../assets/images/bai4-3-google-docs.png'; // đổi thành .png.png nếu file đang tên vậy
+import bai4_1 from '../assets/images/bai4-1-trello-card.png.png';
+import bai4_2 from '../assets/images/bai4-2-trello-board.png.png';
+import bai4_3 from '../assets/images/bai4-3-google-docs.png.png';
 
 // Bài 5
-import bai5_1 from '../assets/images/bai5-1-prompt-canva.png'; // đổi thành .png.png nếu file đang tên vậy
-import bai5_2 from '../assets/images/bai5-2-canva-slides.jpg'; // đổi thành .jpg.png nếu file đang tên vậy
-import bai5_3 from '../assets/images/bai5-3-palette-slides.jpg'; // đổi thành .jpg.png nếu file đang tên vậy
+import bai5_1 from '../assets/images/bai5-1-prompt-canva.png.png';
+import bai5_2 from '../assets/images/bai5-2-canva-slides.jpg.png';
+import bai5_3 from '../assets/images/bai5-3-palette-slides.jpg.png';
 
 // Bài 6
-import bai6_1 from '../assets/images/bai6-1-infographic-ai.png'; // đổi thành .pn.png nếu file đang tên vậy
+import bai6_1 from '../assets/images/bai6-1-infographic-ai.pn.png';
 // Cấu hình link minh chứng mặc định hiển thị cho mọi người xem công khai.
 // Người dùng vẫn có thể tự sửa/thêm tạm trên trình duyệt (lưu vào localStorage).
  export const DEFAULT_SUBMISSION_LINKS: Record<string, string> = {
