@@ -1,4 +1,4 @@
-export type PortfolioSection = 'about' | 'projects' | 'reflection' | 'appendix';
+export type PortfolioSection = 'about' | 'projects' | 'reflection';
 
 export interface ImageSlot {
   id: string;
