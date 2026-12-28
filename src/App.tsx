@@ -211,12 +211,7 @@ export default function App() {
 
         {activeSection === 'reflection' && <ReflectionSection />}
 
-        {activeSection === 'appendix' && (
-          <AppendixSection
-            submissionUrl={submissionLinks.appendix ?? ''}
-            onSaveSubmissionLink={handleSaveSubmissionLink}
-          />
-        )}
+        
       </main>
 
       {/* Complete unified document rendered exclusively for PDF Export / Print */}
