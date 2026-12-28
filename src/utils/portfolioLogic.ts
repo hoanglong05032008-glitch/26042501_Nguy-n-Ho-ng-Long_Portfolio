@@ -129,26 +129,52 @@ export function normalizeAndValidateSubmissionUrl(rawUrl: string): SubmissionUrl
   return { valid: true, url: trimmed };
 }
 
+
 export function parseStoredLinks(
   rawJson: string | null,
   defaults: Record<string, string>
 ): Record<string, string> {
   const result: Record<string, string> = { ...defaults };
-  if (!rawJson) return result;
+
+  if (!rawJson) {
+    return result;
+  }
 
   try {
     const parsed: unknown = JSON.parse(rawJson);
+
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
       return result;
     }
-    for (const [key, value] of Object.entries(parsed)) {
+
+    const storedLinks = parsed as Record<string, unknown>;
+
+    for (const [key, value] of Object.entries(storedLinks)) {
       if (typeof value === 'string') {
         const trimmed = value.trim();
+
         if (trimmed === '' || isSafeExternalUrl(trimmed)) {
           result[key] = trimmed;
         }
       }
     }
+
+    const hasNewBai7Link =
+      typeof storedLinks['bai-7'] === 'string' &&
+      (storedLinks['bai-7'] as string).trim() !== '' &&
+      isSafeExternalUrl((storedLinks['bai-7'] as string).trim());
+
+    const hasOldAppendixLink =
+      typeof storedLinks['appendix'] === 'string' &&
+      (storedLinks['appendix'] as string).trim() !== '' &&
+      isSafeExternalUrl((storedLinks['appendix'] as string).trim());
+
+    if (!hasNewBai7Link && hasOldAppendixLink) {
+      result['bai-7'] = (storedLinks['appendix'] as string).trim();
+    }
+
+    delete result['appendix'];
+
     return result;
   } catch {
     return result;
