@@ -528,7 +528,7 @@ export const PROJECTS: ProjectItem[] = [
     objective:
       'Sử dụng AI tạo sinh để xây dựng và thiết kế nội dung số (bài thuyết trình về thiên nhiên).',
     summary:
-      'Kết hợp Google Gemini, ChatGPT, Canva AI, Adobe Firefly, DALL-E và Stable Diffusion để lên ý tưởng, chọn bảng màu, tạo hình ảnh minh họa và hoàn thiện bài thuyết trình thiên nhiên trên Canva. Đây là bài tập tâm đắc nhất trong cả 6 bài.',
+      'Kết hợp Google Gemini, ChatGPT, Canva AI, Adobe Firefly, DALL-E và Stable Diffusion để lên ý tưởng, chọn bảng màu, tạo hình ảnh minh họa và hoàn thiện bài thuyết trình thiên nhiên trên Canva. Đây là bài tập tâm đắc nhất trong cả 7 bài.',
     toolsUsed: ['Google Gemini', 'ChatGPT', 'Canva AI', 'Adobe Firefly', 'DALL-E', 'Stable Diffusion'],
     stickerKey: 'realStudy',
     highlights: [
