@@ -726,7 +726,7 @@ export function ProjectsSection({
                   : 'text-[#334155] hover:text-[#0F172A]'
               }`}
             >
-              Tất cả (6)
+       Tất cả (7)
             </button>
             {PROJECTS.map((project) => (
               <button
