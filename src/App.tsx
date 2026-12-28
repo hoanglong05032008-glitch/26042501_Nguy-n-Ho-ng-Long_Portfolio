@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AboutSection } from './components/AboutSection';
-import { AppendixSection } from './components/AppendixSection';
+
 import { ExportNotice, type ExportNoticeState } from './components/ExportNotice';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
