@@ -13,9 +13,8 @@ interface HeaderProps {
 
 const NAV_ITEMS: { id: PortfolioSection; label: string }[] = [
   { id: 'about', label: 'Giới thiệu' },
-  { id: 'projects', label: 'Dự án (6 Bài)' },
+  { id: 'projects', label: 'Dự án (7 Bài)' },
   { id: 'reflection', label: 'Tổng kết' },
-  { id: 'appendix', label: 'Phụ lục' },
 ];
 
 export function Header({ activeSection, onSelectSection, onExportPdf, isExporting }: HeaderProps) {
