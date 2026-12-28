@@ -151,6 +151,41 @@ function ProjectCard({
             ))}
           </ol>
         </div>
+                {project.contentModules && project.contentModules.length > 0 && (
+          <div className="space-y-4">
+            {project.contentModules.map((module) => (
+              <section
+                key={module.title}
+                className="rounded-xl border border-[#DCE3EC] bg-[#F8FAFC] p-5 sm:p-6 space-y-3"
+              >
+                <div className="space-y-1">
+                  <p className="text-[11px] uppercase tracking-[0.07em] font-bold text-[#0284C7]">
+                    {module.moduleName}
+                  </p>
+                  <h4 className="font-display text-base sm:text-lg font-bold text-[#0F172A]">
+                    {module.title}
+                  </h4>
+                </div>
+
+                <p className="text-sm text-[#334155] leading-[1.68]">
+                  {module.focus}
+                </p>
+
+                <ul className="space-y-2 text-sm text-[#334155] leading-[1.65]">
+                  {module.items.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <span
+                        className="mt-2.5 w-1.5 h-1.5 rounded-full bg-[#059669] shrink-0"
+                        aria-hidden="true"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+        )}
 
         {/* Bài 2: Academic Ranking & FULL 10-Study Table */}
         {project.academicRanking && (
