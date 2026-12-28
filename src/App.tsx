@@ -237,12 +237,7 @@ export default function App() {
           />
         </section>
 
-        <section className="print-section print-break-before">
-          <AppendixSection
-            submissionUrl={submissionLinks.appendix ?? ''}
-            onSaveSubmissionLink={handleSaveSubmissionLink}
-          />
-        </section>
+        
 
         <section className="print-section print-break-before">
           <ReflectionSection />
