@@ -1,3 +1,4 @@
+
 import { ImagePlus, X } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 import type { ImageSlot, UploadedImageRecord } from '../types/portfolio';
@@ -11,28 +12,47 @@ interface LightboxModalProps {
   onClose: () => void;
 }
 
-export function LightboxModal({ slot, record, onUpload, onClose }: LightboxModalProps) {
+export function LightboxModal({
+  slot,
+  record,
+  onUpload,
+  onClose,
+}: LightboxModalProps) {
   const inputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     if (!slot) return;
+
     const handleKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
+      if (event.key === 'Escape') {
+        onClose();
+      }
     };
+
     window.addEventListener('keydown', handleKey);
-    return () => window.removeEventListener('keydown', handleKey);
+
+    return () => {
+      window.removeEventListener('keydown', handleKey);
+    };
   }, [slot, onClose]);
 
   if (!slot) return null;
 
-  const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  const handleFileChange = (
+    event: React.ChangeEvent<HTMLInputElement>
+  ) => {
     const file = event.target.files?.[0];
+
     if (!file) return;
+
     event.target.value = '';
+
     const check = validateUploadedImage(file);
+
     if (!check.valid) return;
 
     const reader = new FileReader();
+
     reader.onload = () => {
       if (typeof reader.result === 'string') {
         onUpload(slot.id, {
@@ -42,6 +62,7 @@ export function LightboxModal({ slot, record, onUpload, onClose }: LightboxModal
         });
       }
     };
+
     reader.readAsDataURL(file);
   };
 
@@ -55,22 +76,37 @@ export function LightboxModal({ slot, record, onUpload, onClose }: LightboxModal
     >
       <div
         className="relative max-w-4xl w-full bg-white rounded-xl overflow-hidden shadow-2xl border border-[#CBD5E1]"
-        onClick={(e) => e.stopPropagation()}
+        onClick={(event) => event.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4 px-5 py-4 bg-[#0F172A] text-white">
           <div className="flex items-start gap-3 min-w-0">
             <span className="w-7 h-7 rounded-md bg-white flex items-center justify-center shrink-0 mt-0.5">
               <PixelCatMini className="w-5 h-5" />
             </span>
+
             <div className="min-w-0">
               <p className="text-xs text-[#94A3B8]">
-                <span className="font-semibold text-[#34D399]">{slot.figureLabel}</span>
-                <span className="mx-2" aria-hidden="true">·</span>
-                <span className="font-mono break-all text-[#CBD5E1]">{slot.sourceFile}</span>
+                <span className="font-semibold text-[#34D399]">
+                  {slot.figureLabel}
+                </span>
+
+                <span className="mx-2" aria-hidden="true">
+                  ·
+                </span>
+
+                <span className="font-mono break-all text-[#CBD5E1]">
+                  {slot.sourceFile}
+                </span>
               </p>
-              <h3 className="text-base font-bold text-white mt-0.5">{slot.title}</h3>
+
+              <h3 className="text-base font-bold text-white mt-0.5">
+                {slot.title}
+              </h3>
+
               {slot.description && (
-                <p className="text-xs text-[#CBD5E1] mt-1">{slot.description}</p>
+                <p className="text-xs text-[#CBD5E1] mt-1">
+                  {slot.description}
+                </p>
               )}
             </div>
           </div>
@@ -95,31 +131,22 @@ export function LightboxModal({ slot, record, onUpload, onClose }: LightboxModal
         />
 
         <div className="bg-[#F8FAFC] p-6 flex flex-col items-center justify-center max-h-[75vh] overflow-auto gap-4">
-          {record ? (
-            <img
-              src={record.dataUrl}
-              alt={`${slot.figureLabel} — ${slot.title}`}
-              className="max-w-full max-h-[62vh] object-contain rounded-lg border border-[#E2E8F0] bg-white"
-            />
-          ) : (
-            <div className="w-full py-12 rounded-xl border border-dashed border-[#CBD5E1] bg-white flex flex-col items-center justify-center gap-3 text-center px-6">
-              <div className="w-12 h-12 rounded-xl bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center">
-                <ImagePlus className="w-6 h-6" aria-hidden="true" />
-              </div>
-              <p className="text-sm font-semibold text-[#0F172A]">{slot.title}</p>
-              <p className="text-xs font-mono text-[#64748B] break-all max-w-full">
-                {slot.sourceFile}
-              </p>
-              <button
-                type="button"
-                onClick={() => inputRef.current?.click()}
-                className="mt-2 inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-[#0284C7] hover:bg-[#0369A1] rounded-lg transition-colors cursor-pointer"
-              >
-                <ImagePlus className="w-4 h-4" aria-hidden="true" />
-                Chèn ảnh minh họa
-              </button>
-            </div>
-          )}
+          <img
+            src={record?.dataUrl ?? slot.sourceFile}
+            alt={`${slot.figureLabel} — ${slot.title}`}
+            decoding="async"
+            className="max-w-full max-h-[62vh] object-contain rounded-lg border border-[#E2E8F0] bg-white"
+          />
+
+          <button
+            type="button"
+            onClick={() => inputRef.current?.click()}
+            className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-[#0284C7] hover:bg-[#0369A1] rounded-lg transition-colors cursor-pointer"
+          >
+            <ImagePlus className="w-4 h-4" aria-hidden="true" />
+
+            {record ? 'Thay ảnh minh họa' : 'Chèn ảnh khác'}
+          </button>
         </div>
       </div>
     </div>
