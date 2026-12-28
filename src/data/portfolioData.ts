@@ -36,7 +36,7 @@ import bai6_1 from '../assets/images/bai6-1-infographic-ai.pn.png';
   'bai-4': 'https://docs.google.com/document/d/1USv9rAU0sWwKIXRt49wlN8oo_m67P7Zt/edit?usp=sharing',
   'bai-5': 'https://canva.link/a8ld5f5cwwrl1w7',
   'bai-6': 'https://docs.google.com/document/d/1Fjlp_SNmtPkZcimmj6JKNTBLHbEKN1hm/edit?usp=sharing',
-  appendix: 'https://docs.google.com/document/d/1oypraqXSkCzQNsqgD0FTCI7FJgzB9G8a/edit?usp=sharing',
+  'bai-7': 'https://docs.google.com/document/d/1oypraqXSkCzQNsqgD0FTCI7FJgzB9G8a/edit?usp=sharing',
 };
 
 
