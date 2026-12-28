@@ -684,7 +684,7 @@ export function ProjectsSection({
             Tổng hợp minh chứng học phần
           </p>
           <h2 className="creative-title-accent font-display text-3xl sm:text-[38px] font-extrabold tracking-[-0.03em] text-[#0F172A] leading-tight block">
-            Trang Dự Án (6 Bài)
+       Trang Dự Án (7 Bài)
           </h2>
           <p className="text-sm text-[#475569]">
             <span className="font-mono tabular-nums font-semibold text-[#0F172A]">
