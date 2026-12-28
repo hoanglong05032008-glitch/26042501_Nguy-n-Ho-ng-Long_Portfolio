@@ -795,7 +795,7 @@ export function ProjectsSection({
             }}
             className="inline-flex items-center px-4 py-2 text-xs font-semibold text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg transition-colors cursor-pointer"
           >
-            Hiển thị tất cả 6 bài
+            Hiển thị tất cả 7 bài
           </button>
         </div>
       ) : (
