@@ -830,7 +830,7 @@ export const REFLECTION_DATA = {
     },
   ] as ReflectionPillar[],
   favoriteWork:
-    'Điểm tâm đắc nhất của em sau khi xem lại cả 6 bài chính là “Bài tập 2: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung” thuộc Bài 5: Sáng tạo nội dung số. Nhờ bài này, em đã tự tay tạo ra thiết kế Canva đẹp và đúng ý, đồng thời nâng cao kỹ năng làm Canva cũng như xử lý hình ảnh trong thực hành.',
+    'Điểm tâm đắc nhất của em sau khi xem lại cả 7 bài chính là “Bài tập 2: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung” thuộc Bài 5: Sáng tạo nội dung số. Nhờ bài này, em đã tự tay tạo ra thiết kế Canva đẹp và đúng ý, đồng thời nâng cao kỹ năng làm Canva cũng như xử lý hình ảnh trong thực hành.',
   challenges:
     'Học môn này kết hợp với nền tảng công nghệ còn chưa thật sự tốt khiến em tốn khá nhiều thời gian ở Bài 1 và Bài 2, nhưng khi đã quen dần thì thao tác ngày càng thành thạo hơn. Trong quá trình làm theo hướng dẫn và thực hiện, em đã chủ động nhờ bạn bè hỗ trợ cũng như tự tìm hiểu thêm trên mạng (và dùng Gemini cho các bài liên quan đến AI).',
 };
