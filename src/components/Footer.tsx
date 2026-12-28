@@ -69,13 +69,7 @@ export function Footer({ onSelectSection, onExportPdf, isExporting }: FooterProp
           >
             Tổng kết
           </button>
-          <button
-            type="button"
-            onClick={() => navigate('appendix')}
-            className="hover:text-[#38BDF8] transition-colors cursor-pointer whitespace-nowrap"
-          >
-            Phụ lục
-          </button>
+          
           <button
             type="button"
             onClick={onExportPdf}
