@@ -703,9 +703,7 @@ export const PROJECTS: ProjectItem[] = [
       'Hoàn thiện bài luận có quy trình đánh giá và chỉnh sửa minh bạch qua 3 lượt prompt.',
       'Xác lập bộ nguyên tắc ứng dụng AI có trách nhiệm làm nền tảng cho mục tiêu xây dựng chatbot tư vấn tâm lý sau này.',
     ],
-    imageSlots: [
-      {
-        
+    
     imageSlots: [
       {
         id: 'b6-fig1',
