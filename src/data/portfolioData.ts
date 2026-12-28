@@ -705,6 +705,9 @@ export const PROJECTS: ProjectItem[] = [
     ],
     imageSlots: [
       {
+        
+    imageSlots: [
+      {
         id: 'b6-fig1',
         sourceFile: bai6_1,
         figureLabel: 'Hình 1',
@@ -713,6 +716,62 @@ export const PROJECTS: ProjectItem[] = [
         aspect: '3:4',
       },
     ],
+  },
+  {
+    id: 'bai-7',
+    number: 7,
+    code: 'Bài 7',
+    title: 'Học liệu mở rộng IELTS 5.5 → 6.5 và ứng dụng AI cá nhân hóa',
+    shortTitle: 'IELTS & AI cá nhân hóa',
+    moduleName: 'Bài 7',
+    sourceFile: 'tmpzhf5m6_26042501-nguyen-hoang-long-bai-2-cua-bai-7c-tuan-11.docx',
+    objective:
+      'Phát triển học liệu IELTS theo mục tiêu nâng band từ 5.5 lên 6.5 và nghiên cứu ứng dụng AI trong cá nhân hóa hoạt động học tập.',
+    summary:
+      'Gồm hai nội dung: bộ học liệu IELTS với chủ đề Environment and Sustainable Living và báo cáo nghiên cứu về ứng dụng AI cá nhân hóa trong học tập.',
+    toolsUsed: ['AI hỗ trợ học tập'],
+    stickerKey: 'realStudy',
+    processSteps: [
+      {
+        step: 'Xây dựng học liệu IELTS',
+        detail:
+          'Phát triển hệ thống từ vựng và bài tập thực hành theo chủ đề Environment and Sustainable Living, hướng tới mục tiêu IELTS 6.5.',
+      },
+      {
+        step: 'Nghiên cứu ứng dụng AI',
+        detail:
+          'Phân tích khả năng cá nhân hóa trải nghiệm học tập theo năng lực và mục tiêu của người học.',
+      },
+    ],
+    outcomes: [
+      'Xây dựng học liệu hỗ trợ phát triển từ vựng học thuật, đọc hiểu và viết luận IELTS.',
+      'Nhận diện vai trò của AI trong cá nhân hóa học tập, đồng thời nhấn mạnh việc kiểm chứng thông tin và duy trì tính chủ động của người học.',
+    ],
+    contentModules: [
+      {
+        moduleName: 'Học liệu mở rộng',
+        title: 'Bộ học liệu IELTS 5.5 → 6.5: Environment and Sustainable Living',
+        focus:
+          'Ứng dụng AI hỗ trợ cá nhân hóa lộ trình nâng band từ 5.5 lên 6.5 theo chủ đề Môi trường và Lối sống bền vững.',
+        items: [
+          'Phát triển hệ thống từ vựng học thuật theo chủ đề môi trường và phát triển bền vững.',
+          'Tổ chức bài tập thực hành hướng tới nâng cao năng lực đọc hiểu, viết luận và diễn đạt ý tưởng rõ ràng hơn.',
+          'Điều chỉnh mức độ khó và phản hồi phù hợp với xuất phát điểm IELTS 5.5 hướng đến mục tiêu 6.5.',
+        ],
+      },
+      {
+        moduleName: 'Báo cáo nghiên cứu',
+        title: 'Báo cáo ứng dụng AI cá nhân hóa trong học tập',
+        focus:
+          'Phân tích cách công nghệ AI hỗ trợ thiết kế trải nghiệm học tập linh hoạt theo năng lực và mục tiêu cá nhân.',
+        items: [
+          'Ghi nhận tiềm năng tiết kiệm thời gian tổng hợp học liệu và xây dựng kế hoạch ôn tập cá nhân hóa.',
+          'Nhấn mạnh vai trò chủ động kiểm chứng nội dung và giữ kỷ luật tự học của người học.',
+          'Kết nối trực tiếp với định hướng tương lai về ứng dụng AI nhân văn trong giáo dục và hỗ trợ tâm lý.',
+        ],
+      },
+    ],
+    imageSlots: [],
   },
 ];
 
