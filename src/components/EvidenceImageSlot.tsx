@@ -1,3 +1,4 @@
+
 import { Eye, ImagePlus, Trash2, Upload } from 'lucide-react';
 import { useRef, useState } from 'react';
 import type { ImageSlot, UploadedImageRecord } from '../types/portfolio';
@@ -28,19 +29,25 @@ export function EvidenceImageSlot({
         ? 'aspect-[4/3]'
         : 'aspect-[16/9]';
 
-  const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  const handleFileChange = (
+    event: React.ChangeEvent<HTMLInputElement>
+  ) => {
     const file = event.target.files?.[0];
     if (!file) return;
+
     event.target.value = '';
 
     const check = validateUploadedImage(file);
+
     if (!check.valid) {
       setError(check.reason ?? 'Tệp hình ảnh không hợp lệ.');
       return;
     }
 
     setError(null);
+
     const reader = new FileReader();
+
     reader.onload = () => {
       if (typeof reader.result === 'string') {
         onUpload(slot.id, {
@@ -50,6 +57,11 @@ export function EvidenceImageSlot({
         });
       }
     };
+
+    reader.onerror = () => {
+      setError('Không thể đọc tệp hình ảnh. Vui lòng thử lại.');
+    };
+
     reader.readAsDataURL(file);
   };
 
@@ -58,17 +70,27 @@ export function EvidenceImageSlot({
       <div className="px-4 py-3.5 border-b border-[#E2E8F0] bg-[#F8FAFC]/60 flex items-start justify-between gap-3">
         <div className="min-w-0 space-y-1">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs">
-            <span className="font-semibold text-[#0284C7]">{slot.figureLabel}</span>
-            <span className="text-[#CBD5E1]" aria-hidden="true">·</span>
+            <span className="font-semibold text-[#0284C7]">
+              {slot.figureLabel}
+            </span>
+
+            <span className="text-[#CBD5E1]" aria-hidden="true">
+              ·
+            </span>
+
             <span className="font-mono text-[11px] text-[#64748B] truncate max-w-[240px] sm:max-w-sm">
               {slot.sourceFile}
             </span>
           </div>
+
           <figcaption className="text-sm font-bold tracking-[-0.01em] text-[#0F172A] leading-snug">
             {slot.title}
           </figcaption>
+
           {slot.description && (
-            <p className="text-xs text-[#475569] leading-relaxed">{slot.description}</p>
+            <p className="text-xs text-[#475569] leading-relaxed">
+              {slot.description}
+            </p>
           )}
         </div>
 
@@ -93,8 +115,10 @@ export function EvidenceImageSlot({
             ) : (
               <ImagePlus className="w-3.5 h-3.5" aria-hidden="true" />
             )}
+
             {record ? 'Đổi ảnh' : 'Chèn ảnh'}
           </button>
+
           {record && (
             <button
               type="button"
@@ -109,27 +133,20 @@ export function EvidenceImageSlot({
       </div>
 
       <div className="p-3 bg-[#F8FAFC] flex-1 flex flex-col justify-between gap-2.5">
-        {record ? (
-          <div className="rounded-lg overflow-hidden border border-[#E2E8F0] bg-white">
-            <img
-              src={record.dataUrl}
-              alt={`${slot.figureLabel} — ${slot.title}`}
-              className="w-full max-h-[420px] object-contain mx-auto block"
-            />
-          </div>
-        ) : (
-          <div
-            className={`w-full ${aspectClass} rounded-lg border border-dashed border-[#CBD5E1] hover:border-[#0284C7]/60 bg-white flex flex-col items-center justify-center gap-2.5 px-5 text-center transition-colors`}
-          >
-            <div className="w-11 h-11 rounded-xl bg-[#E0F2FE] text-[#0284C7] ring-1 ring-[#BAE6FD] flex items-center justify-center">
-              <ImagePlus className="w-5 h-5" aria-hidden="true" />
-            </div>
-            <p className="text-xs font-semibold text-[#0F172A] leading-snug">{slot.title}</p>
-            <p className="text-[11px] font-mono text-[#64748B] break-all max-w-full">
-              {slot.sourceFile}
-            </p>
-          </div>
-        )}
+        <div className="rounded-lg overflow-hidden border border-[#E2E8F0] bg-white">
+          <img
+            src={record?.dataUrl ?? slot.sourceFile}
+            alt={`${slot.figureLabel} — ${slot.title}`}
+            decoding="async"
+            loading="lazy"
+            className={`w-full ${
+              record ? 'max-h-[420px]' : aspectClass
+            } object-contain mx-auto block`}
+            onError={() => {
+              setError('Không thể tải ảnh. Vui lòng kiểm tra đường dẫn ảnh trên GitHub.');
+            }}
+          />
+        </div>
 
         <div className="no-print flex items-center justify-between gap-2">
           <button
