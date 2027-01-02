@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Portfolio Cat VNU1001
 
-# Run and deploy your AI Studio app
+Portfolio học tập VNU1001 với giao diện mèo đáng yêu, hiện đại và responsive.
 
-This contains everything you need to run your app locally.
+## Chạy thử trên Windows
 
-View your app in AI Studio: https://ai.studio/apps/4a4c25b4-54bb-4fad-8336-2bdd848c7bc9
+1. Giải nén toàn bộ ZIP vào một thư mục bình thường.
+2. Mở thư mục `Portfolio_Cat_VNU1001`.
+3. Nhấp đúp `START_PORTFOLIO.bat`.
+4. Chờ npm cài đặt các gói cần thiết (cần kết nối Internet ở lần đầu).
+5. Trình duyệt mở địa chỉ `http://localhost:5173/`. Nếu không tự mở, sao chép địa chỉ này vào Chrome.
+6. Giữ cửa sổ đen đang chạy để website hoạt động; nhấn Ctrl+C để dừng.
 
-## Run Locally
+Yêu cầu: Node.js bản LTS (npm đi kèm). Không mở trực tiếp `index.html` bằng cách nhấp đúp.
 
-**Prerequisites:**  Node.js
+## Kiểm tra trước khi xuất bản
 
+- Chạy `npm run typecheck` để kiểm tra TypeScript.
+- Chạy `npm run build` để tạo bản production trong `dist/`.
+- Chỉ đưa lên GitHub/Vercel sau khi cả hai lệnh hoàn tất không có lỗi và đã kiểm tra đủ Bài 1–7, hình ảnh, liên kết.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Nội dung
+
+Dự án gồm 7 bài học, phần tổng kết, ảnh minh chứng có trong `src/assets/images` và các liên kết tài liệu được khai báo trong `src/data/portfolioData.ts`. Bài 7 được trình bày là Bài 7, không dùng nhãn Phụ lục.
