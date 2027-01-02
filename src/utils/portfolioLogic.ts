@@ -96,7 +96,7 @@ export function isSafeExternalUrl(url: string): boolean {
 }
 
 export function parseSection(value: string | null | undefined): PortfolioSection {
-if (value === 'about' || value === 'projects' || value === 'reflection') {
+  if (value === 'about' || value === 'projects' || value === 'reflection') {
     return value;
   }
   return 'about';

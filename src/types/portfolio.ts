@@ -80,8 +80,8 @@ export interface ProjectItem {
   ethicsAnalysis?: string[];
   policyReferences?: { code: string; title: string; relevance: string }[];
   essayPrompts?: { stage: string; prompt: string; evaluation: string; revision: string }[];
-   personalPrinciples?: string[];
-  contentModules?: AppendixModule[];
+  personalPrinciples?: string[];
+  contentModules?: ContentModule[];
 }
 
 export interface UploadedImageRecord {
@@ -90,7 +90,7 @@ export interface UploadedImageRecord {
   updatedAt: number;
 }
 
-export interface AppendixModule {
+export interface ContentModule {
   moduleName: string;
   title: string;
   focus: string;

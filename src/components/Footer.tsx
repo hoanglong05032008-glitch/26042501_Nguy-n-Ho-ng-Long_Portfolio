@@ -60,7 +60,7 @@ export function Footer({ onSelectSection, onExportPdf, isExporting }: FooterProp
             onClick={() => navigate('projects')}
             className="hover:text-[#38BDF8] transition-colors cursor-pointer whitespace-nowrap"
           >
-            Dự án (6 Bài)
+            Dự án (7 Bài)
           </button>
           <button
             type="button"

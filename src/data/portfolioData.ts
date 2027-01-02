@@ -2,7 +2,7 @@ import realHeroImg from '../assets/images/real_cat_hero_tech_1798307792787.jpg';
 import realStudyImg from '../assets/images/real_cat_study_1798307791489.jpg';
 import pixelCodingImg from '../assets/images/pixel_cat_coding_1798307793137.jpg';
 import pixelWaveImg from '../assets/images/pixel_cat_wave_1798307793183.jpg';
-import type { AppendixModule, ProjectItem, ReflectionPillar } from '../types/portfolio';
+import type { ProjectItem, ReflectionPillar } from '../types/portfolio';
 // Bài 1
 import bai1_1 from '../assets/images/bai1-1-home.png.png';
 import bai1_2 from '../assets/images/bai1-2-new-menu.png.png';
@@ -770,31 +770,6 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
     imageSlots: [],
-  },
-];
-
-export const APPENDIX_SOURCE = 'tmpzhf5m6_26042501-nguyen-hoang-long-bai-2-cua-bai-7c-tuan-11.docx';
-
-export const APPENDIX_MODULES: AppendixModule[] = [
-  {
-    moduleName: 'Học liệu mở rộng',
-    title: 'Bộ học liệu IELTS 5.5 → 6.5: Environment and Sustainable Living',
-    focus: 'Ứng dụng AI hỗ trợ cá nhân hóa lộ trình nâng band từ 5.5 lên 6.5 theo chủ đề Môi trường và Lối sống bền vững.',
-    items: [
-      'Phát triển hệ thống từ vựng học thuật theo chủ đề môi trường và phát triển bền vững.',
-      'Tổ chức bài tập thực hành hướng tới nâng cao năng lực đọc hiểu, viết luận và diễn đạt ý tưởng rõ ràng hơn.',
-      'Điều chỉnh mức độ khó và phản hồi phù hợp với xuất phát điểm IELTS 5.5 hướng đến mục tiêu 6.5.',
-    ],
-  },
-  {
-    moduleName: 'Báo cáo nghiên cứu',
-    title: 'Báo cáo ứng dụng AI cá nhân hóa trong học tập',
-    focus: 'Phân tích cách công nghệ AI hỗ trợ thiết kế trải nghiệm học tập linh hoạt theo năng lực và mục tiêu cá nhân.',
-    items: [
-      'Ghi nhận tiềm năng tiết kiệm thời gian tổng hợp học liệu và xây dựng kế hoạch ôn tập cá nhân hóa.',
-      'Nhấn mạnh vai trò chủ động kiểm chứng nội dung và giữ kỷ luật tự học của người học.',
-      'Kết nối trực tiếp với định hướng tương lai về ứng dụng AI nhân văn trong giáo dục và hỗ trợ tâm lý.',
-    ],
   },
 ];
 

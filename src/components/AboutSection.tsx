@@ -49,7 +49,7 @@ export function AboutSection({ onNavigateProjects, onSelectSection }: AboutSecti
                 onClick={() => onNavigateProjects()}
                 className="creative-btn-shine inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-[#0F172A] to-[#1E293B] hover:from-[#1E293B] hover:to-[#0284C7] rounded-xl shadow-[0_10px_24px_-6px_rgba(15,23,42,0.42)] hover:shadow-[0_14px_28px_-8px_rgba(2,132,199,0.4)] transition-all duration-300 cursor-pointer"
               >
-                Xem Dự Án (6 Bài)
+                Xem Dự Án (7 Bài)
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
               <button
@@ -195,7 +195,7 @@ export function AboutSection({ onNavigateProjects, onSelectSection }: AboutSecti
       {/* Artistic Divider */}
       <div className="no-print creative-divider" aria-hidden="true" />
 
-      {/* Curriculum Directory of 6 Projects */}
+      {/* Curriculum Directory of 7 Projects */}
       <section className="space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#DCE3EC] pb-4">
           <div>
@@ -204,7 +204,7 @@ export function AboutSection({ onNavigateProjects, onSelectSection }: AboutSecti
               Tổng quan hồ sơ
             </p>
             <h2 className="creative-title-accent font-display text-2xl sm:text-[30px] font-bold tracking-[-0.025em] text-[#0F172A] mt-1 block">
-              6 bài tập thành phần
+              7 bài tập thành phần
             </h2>
           </div>
           <button

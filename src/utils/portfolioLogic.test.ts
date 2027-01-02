@@ -104,7 +104,7 @@ test('isSafeExternalUrl allows only http and https protocols', () => {
 test('parseSection defaults unknown values to about', () => {
   assert.equal(parseSection('projects'), 'projects');
   assert.equal(parseSection('reflection'), 'reflection');
-  assert.equal(parseSection('appendix'), 'appendix');
+  assert.equal(parseSection('appendix'), 'about');
   assert.equal(parseSection('unknown'), 'about');
   assert.equal(parseSection(null), 'about');
 });
